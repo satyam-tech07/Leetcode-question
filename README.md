@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/satyam-tech07/Leetcode-question/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyam-tech07/Leetcode-question/tree/master/0977-squares-of-a-sorted-array) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/satyam-tech07/Leetcode-question/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
@@ -212,5 +213,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/0876-middle-of-the-linked-list) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/satyam-tech07/Leetcode-question/tree/master/2181-merge-nodes-in-between-zeros) |
 <!---LeetCode Topics End-->
