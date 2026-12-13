@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/satyam-tech07/Leetcode-question/tree/master/0002-add-two-numbers) |
+| [0025-reverse-nodes-in-k-group](https://github.com/satyam-tech07/Leetcode-question/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/satyam-tech07/Leetcode-question/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/satyam-tech07/Leetcode-question/tree/master/0231-power-of-two) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/satyam-tech07/Leetcode-question/tree/master/0002-add-two-numbers) |
+| [0025-reverse-nodes-in-k-group](https://github.com/satyam-tech07/Leetcode-question/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/satyam-tech07/Leetcode-question/tree/master/0141-linked-list-cycle) |
