@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/satyam-tech07/Leetcode-question/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/satyam-tech07/Leetcode-question/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/satyam-tech07/Leetcode-question/tree/master/0867-transpose-matrix) |
+| [0905-sort-array-by-parity](https://github.com/satyam-tech07/Leetcode-question/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyam-tech07/Leetcode-question/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/satyam-tech07/Leetcode-question/tree/master/1051-height-checker) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/satyam-tech07/Leetcode-question/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/satyam-tech07/Leetcode-question/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/satyam-tech07/Leetcode-question/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/0876-middle-of-the-linked-list) |
+| [0905-sort-array-by-parity](https://github.com/satyam-tech07/Leetcode-question/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyam-tech07/Leetcode-question/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/satyam-tech07/Leetcode-question/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/satyam-tech07/Leetcode-question/tree/master/3884-first-matching-character-from-both-ends) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/satyam-tech07/Leetcode-question/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/satyam-tech07/Leetcode-question/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/satyam-tech07/Leetcode-question/tree/master/0217-contains-duplicate) |
+| [0905-sort-array-by-parity](https://github.com/satyam-tech07/Leetcode-question/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/satyam-tech07/Leetcode-question/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/satyam-tech07/Leetcode-question/tree/master/1051-height-checker) |
 ## Memoization
