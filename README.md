@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/satyam-tech07/Leetcode-question/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/satyam-tech07/Leetcode-question/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/satyam-tech07/Leetcode-question/tree/master/0371-sum-of-two-integers) |
+| [0507-perfect-number](https://github.com/satyam-tech07/Leetcode-question/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/satyam-tech07/Leetcode-question/tree/master/0509-fibonacci-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/satyam-tech07/Leetcode-question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/satyam-tech07/Leetcode-question/tree/master/3870-count-commas-in-range) |
