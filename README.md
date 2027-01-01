@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/satyam-tech07/Leetcode-question/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/satyam-tech07/Leetcode-question/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/satyam-tech07/Leetcode-question/tree/master/0151-reverse-words-in-a-string) |
+| [0290-word-pattern](https://github.com/satyam-tech07/Leetcode-question/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/satyam-tech07/Leetcode-question/tree/master/0344-reverse-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/satyam-tech07/Leetcode-question/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/satyam-tech07/Leetcode-question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/satyam-tech07/Leetcode-question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/satyam-tech07/Leetcode-question/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/satyam-tech07/Leetcode-question/tree/master/0217-contains-duplicate) |
+| [0290-word-pattern](https://github.com/satyam-tech07/Leetcode-question/tree/master/0290-word-pattern) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/satyam-tech07/Leetcode-question/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/satyam-tech07/Leetcode-question/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
